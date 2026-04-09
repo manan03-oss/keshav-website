@@ -1,0 +1,170 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background-color: #f8f9fa;
+  color: #333;
+}
+.navbar {
+  display: flex;
+  align-items: center;
+  background-color: white;
+  padding: 15px 40px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.logo-img {
+  height: 60px;
+  margin-right: 20px;
+  border-radius: 50%; /* Makes the logo circular if it's square */
+}
+
+.navbar h2 {
+  color: #d35400; /* A warm, food-friendly orange/red */
+}
+.hero-section {
+  position: relative;
+  text-align: center;
+  background-color: #ffeaa7; 
+  padding-bottom: 40px;
+}
+
+.hero-image-split {
+  display: flex; /* This puts the images in a row */
+  width: 100%;
+  height: 400px;
+}
+
+.hero-img-half {
+  width: 50%; /* Each image takes up exactly half the screen */
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-text {
+  margin-top: -30px; 
+  position: relative;
+  z-index: 10;
+  background: white;
+  display: inline-block;
+  padding: 20px 40px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.hero-text h1 {
+  font-size: 2.5rem;
+  color: #2c3e50;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  color: #7f8c8d;
+}
+
+.menu-container {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.menu-toggle {
+  margin-bottom: 30px;
+}
+
+.menu-toggle button {
+  padding: 10px 25px;
+  margin: 0 10px;
+  border: 2px solid #d35400;
+  background: white;
+  color: #d35400;
+  cursor: pointer;
+  font-weight: bold;
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+.menu-toggle button.active {
+  background: #d35400;
+  color: white;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.menu-item {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.05);
+  border-bottom: 4px solid #d35400;
+}
+
+.price {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+  color: #27ae60;
+}
+.contact-container {
+  padding: 60px 20px;
+  background-color: #fff3e0;
+  text-align: center;
+}
+
+.contact-card {
+  max-width: 800px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 15px;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+  flex-wrap: wrap; /* Makes it responsive for mobile */
+}
+
+.contact-info {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+.contact-info h3 {
+  color: #d35400;
+  margin-bottom: 10px;
+}
+
+.contact-info p {
+  margin: 8px 0;
+  color: #555;
+}
+
+.maps-button {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 20px;
+  background-color: #27ae60;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.contact-vibe {
+  font-style: italic;
+  font-size: 1.1rem;
+  color: #d35400;
+  border: 2px dashed #d35400;
+  padding: 20px;
+  border-radius: 10px;
+}
